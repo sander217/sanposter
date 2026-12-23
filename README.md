@@ -1,0 +1,52 @@
+# sanposter
+
+A skill that makes an AI agent design posters instead of web pages at poster size. One idea, one strong image, type that does something to it. The default style is Neo-brutalism, and you can replace it.
+
+<p>
+<img src="docs/pigeon.jpg" height="420" alt="Public notice: a pigeon leans over a black wall and pecks the character for feed">
+<img src="docs/repair.jpg" height="420" alt="Repair day: a cracked poster with a cracked fan, held together by yellow tape">
+<img src="docs/lemon.jpg" height="420" alt="Lemon soda: a lemon slice sinks into four rows of type">
+</p>
+
+*Made with this method. The subjects, places, dates and prices are invented.*
+
+## What you get
+
+- a finished poster as PNG at exact size, plus the HTML behind it
+- three compositions compared before one is finished
+- proper Traditional Chinese display type: fonts tested character by character, line breaks, vertical setting, punctuation
+- safe areas for stories and vertical screens, type sizes worked out from reading distance
+- a list of every photo and font with its licence
+
+## Install
+
+Clone or copy this repository, as a folder named `sanposter`, into your agent's skills folder. For Claude Code that is `~/.claude/skills/sanposter`. Then ask:
+
+> 幫我做一張海報：社區二手書市集，5 月 9 日週日下午 2 點到 6 點，中正公園，免費入場，IG 直式
+
+The agent needs to run a Chromium browser from the command line and to open image files. Python 3 is used once, to crop the picture.
+
+## Change the style
+
+Put your own `TASTE.md` in your working folder, with the same headings as [TASTE.md](TASTE.md). The method stays, the look changes.
+
+## Limits
+
+- Files are RGB. For offset printing, a printer or designer has to convert and proof them. See [formats.md](references/formats.md).
+- Fonts and photos load from the internet while rendering.
+- Photo licences do not cover people or trademarks shown in a photo. Check before you publish.
+- Results depend on the model and on the photos available. Look at the poster before you use it.
+
+## 繁體中文
+
+這個技能讓 AI agent 真的做海報，而不是把網頁放大。每張海報只講一個點子，用一張有力的圖，讓字和圖互相作用。預設風格是 Neo-brutalism，想換風格就在工作資料夾放一份自己的 `TASTE.md`。
+
+會拿到：精確尺寸的 PNG、可以再修改的 HTML、三種構圖的比較，以及照片和字型的授權清單。檔案是 RGB，要送印刷廠的話，需要由印刷廠或設計師轉檔打樣。
+
+## Photo credits
+
+Altered photos from Unsplash, under the [Unsplash licence](https://unsplash.com/license): [pigeon](https://unsplash.com/photos/white-and-purple-bird-in-close-up-photography-axdNdE_5Ztc) by @sneha_snaps, [fan](https://unsplash.com/photos/a-round-black-object-with-a-round-top-RNQA0_f1ASI) by @arianzesan, [lemon](https://unsplash.com/photos/sliced-orange-fruit-on-white-background-G693X4i3F2I) by @mockupgraphics.
+
+## Licence
+
+[MIT](LICENSE) for the skill files. The three example pictures in `docs/` contain altered Unsplash photos, so the Unsplash licence also applies to them.

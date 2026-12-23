@@ -1,0 +1,78 @@
+---
+name: sanposter
+description: Design finished posters as HTML rendered to exact-size PNG, built on one strong idea, one strong image and type that interacts with it, Neo-brutalist by default through a replaceable TASTE.md. Use whenever someone wants a poster, event or product poster, public notice, flyer, key visual, vertical digital signage, story or social image, including 海報, 活動海報, 公告, 傳單, 直式看板, 限時動態 and 主視覺, even if they only describe the event and never say poster. Not for websites, app screens, slide decks, logos or multi-page print.
+---
+
+# sanposter
+
+A poster is seen before it is read, often from across a street and for two seconds. It is not a web page: there are no sections, cards or buttons to arrange. What works is one idea that people get at a glance, carried by one image, with the words doing something to that image or the image doing something to the words.
+
+The usual failure is a web page at poster size: flat colour blocks, a big heading, a picture built from circles and rectangles, facts in boxes. If a draft looks like that, the idea is missing. More styling will not help.
+
+## Before starting
+
+1. **Style.** Read `TASTE.md` in the user's working folder if there is one. Otherwise read the `TASTE.md` next to this file. It decides colour, type, line and mood. The method below stays the same for any style.
+2. **Brief.** Settle these from what the user already said:
+   - who sees it, where, from how far, for how long
+   - the one thing they should feel or do
+   - facts that must be on it (name, date, place, price, contact)
+   - size and file, and whether it is for a screen or for print
+   - photos, logo or colours the user already has
+
+   Ask only when a missing answer would make you invent a fact or pick the wrong size, and ask everything in one message. Otherwise choose, say what you assumed, and go on. Never make up a date, price, address, sponsor or quote for a real event.
+
+Work in `sanposter-output/<short-name>/` in the user's folder, unless they name another place.
+
+## Method
+
+### 1. Write the idea in one sentence
+
+Read `references/idea.md`. Fill in: **[image] [does something to] [word]**. For example: a pigeon leans over a wall and pecks the word 餵. If the verb is "sits next to" or "is behind", there is no idea yet. Write at least five sentences into `notes.md` in the working folder, then keep the three that differ most.
+
+### 2. Find the one image
+
+Read `references/image.md`. Look at real candidates before drawing any layout, because the photo's pose and light decide the composition. Compare the pixels of the part you will use with the size it fills on the sheet. A soft photo or a ragged edge ruins a poster that is otherwise good.
+
+A poster made only of type is a fair choice when the word itself can become the picture.
+
+### 3. Draft three compositions
+
+Different means a different structure: another hero, another crop, another direction of reading, another event between image and type. The same layout in three colours counts as one draft. Keep them rough, with real words and the real photo, and about equal in care.
+
+`references/kit.md` has tested code for ink-exact type, missing-character warnings, cut-outs, contours and bent type. `references/render.md` has the render command and the contact sheet. Put the three next to each other at normal size and at 120 px wide, look, and choose. Say in one or two sentences why the winner won.
+
+Choose yourself and go on, unless the user asked to pick. Show the other drafts at the end.
+
+### 4. Finish the best one
+
+- **Colour structure.** Before polishing, try four to six ways to divide the chosen draft into flood colour, black and photo, next to each other at small size. This is cheap, and it often improves a poster more than anything after it. A border between two colours can become part of the idea: a wall, a waterline, a horizon.
+- **Type.** With Chinese text, read `references/chinese-type.md` before setting it.
+- **Size and distance.** Read `references/formats.md` for reading distance, safe areas on vertical screens and stories, and what this method cannot do for print.
+- Remove anything that carries neither the idea nor a needed fact.
+- Then spend the time on edges, spacing and the exact point where image and type touch. That point is where people look.
+
+### 5. Check the render, not the code
+
+Render at final size and go through the checklist in `references/render.md`: thumbnail, 100% edges, every character against the brief, safe areas, greyscale. Look at the picture with your own eyes each time. Fix and render again until nothing on the list is open.
+
+## Hand over
+
+- the PNG at exact size, and the HTML with its `kit.js`
+- a contact sheet with all three drafts
+- `SOURCES.md`: page, author and licence for every photo and font
+- in the message: the idea in one sentence, what was assumed, and what is not verified. For print, say plainly that the file is RGB and has to be converted by the printer or a designer.
+- one question: does the look hold, or what is off?
+
+Feedback on a poster is often short, such as "ugly" or "rough". Find which layer it is about before changing things: idea, composition, image quality or type. Rough usually means image edges or a soft photo. Ugly usually means the idea or the composition, and new colours will not fix that.
+
+## Files
+
+| File | Read it when |
+|---|---|
+| `TASTE.md` | always, unless the user has their own |
+| `references/idea.md` | step 1 and step 3 |
+| `references/image.md` | step 2 |
+| `references/kit.md` | step 3, before writing HTML |
+| `references/chinese-type.md` | the poster has Chinese on it |
+| `references/formats.md` | step 4, or earlier when the size is not given |
+| `references/render.md` | step 3 and step 5 |
