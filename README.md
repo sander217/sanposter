@@ -1,6 +1,6 @@
 # sanposter
 
-A skill that makes an AI agent design posters instead of web pages at poster size. One idea, one strong image, type that does something to it. The default style is Neo-brutalism, and you can replace it.
+A skill that makes an AI agent design posters instead of web pages at poster size. One idea, one strong image, type that does something to it. The default style is Neo-brutalism. Four other styles are included, and you can write your own.
 
 <p>
 <img src="docs/pigeon.jpg" width="32.8%" alt="Public notice: a pigeon leans over a black wall and pecks the character for feed">
@@ -28,7 +28,19 @@ The agent needs to run a Chromium browser from the command line and to open imag
 
 ## Change the style
 
-Put your own `TASTE.md` in your working folder, with the same headings as [TASTE.md](TASTE.md). The method stays, the look changes.
+Name a style in your request, for example "in the Riso style" or 「用留白風格」. The same invented event in all four:
+
+<img src="docs/styles.jpg" width="96%" alt="Four posters for a rainy day cinema: Swiss grid, Riso two-colour print, quiet, night street">
+
+| Style | Good for |
+|---|---|
+| Neo-brutalism, the default: [TASTE.md](TASTE.md) | notices, sales, events that want attention |
+| [Swiss grid](styles/swiss.md) | design, architecture, lectures, institutions |
+| [Riso two-colour print](styles/riso.md) | markets, music, zines, workshops |
+| [Quiet](styles/quiet.md) | exhibitions, books, theatre, calm occasions |
+| [Night street](styles/night.md) | film, concerts, bars, late events |
+
+For your own style, put a `TASTE.md` in your working folder, with the same headings as [TASTE.md](TASTE.md). The method stays, the look changes.
 
 ## Limits
 
@@ -39,7 +51,7 @@ Put your own `TASTE.md` in your working folder, with the same headings as [TASTE
 
 ## 繁體中文
 
-這個技能讓 AI agent 真的做海報，而不是把網頁放大。每張海報只講一個點子，用一張有力的圖，讓字和圖互相作用。預設風格是 Neo-brutalism，想換風格就在工作資料夾放一份自己的 `TASTE.md`。
+這個技能讓 AI agent 真的做海報，而不是把網頁放大。每張海報只講一個點子，用一張有力的圖，讓字和圖互相作用。預設風格是 Neo-brutalism，另外有 Swiss 網格、Riso 雙色、留白、夜景四種，說出名字就能換。也可以在工作資料夾放一份自己的 `TASTE.md`。
 
 會拿到：精確尺寸的 PNG、可以再修改的 HTML、三種構圖的比較，以及照片和字型的授權清單。檔案是 RGB，要送印刷廠的話，需要由印刷廠或設計師轉檔打樣。
 
@@ -47,6 +59,8 @@ Put your own `TASTE.md` in your working folder, with the same headings as [TASTE
 
 Altered photos from Unsplash, under the [Unsplash licence](https://unsplash.com/license): [pigeon](https://unsplash.com/photos/white-and-purple-bird-in-close-up-photography-axdNdE_5Ztc) by @sneha_snaps, [fan](https://unsplash.com/photos/a-round-black-object-with-a-round-top-RNQA0_f1ASI) by @arianzesan, [lemon](https://unsplash.com/photos/sliced-orange-fruit-on-white-background-G693X4i3F2I) by @mockupgraphics.
 
+Style samples: [man with umbrella](https://unsplash.com/photos/person-holding-black-umbrella-V0cxpREVeG0) by @krrishabh, [umbrella from below](https://unsplash.com/photos/yellow-umbrella-RnLqehREQr8) by @katherine1690, [white umbrella](https://unsplash.com/photos/a-lone-white-umbrella-standing-in-the-middle-of-a-field-uz3qvT9KeHo) by @freys, [night street](https://unsplash.com/photos/man-crossing-road-with-umbrella-tbS9zHMvyus) by @leronep.
+
 ## Licence
 
-[MIT](LICENSE) for the skill files. The three example pictures in `docs/` contain altered Unsplash photos, so the Unsplash licence also applies to them.
+[MIT](LICENSE) for the skill files. The example pictures in `docs/` contain altered Unsplash photos, so the Unsplash licence also applies to them.

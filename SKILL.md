@@ -1,6 +1,6 @@
 ---
 name: sanposter
-description: Design finished posters as HTML rendered to exact-size PNG, built on one strong idea, one strong image and type that interacts with it, Neo-brutalist by default through a replaceable TASTE.md. Use whenever someone wants a poster, event or product poster, public notice, flyer, key visual, vertical digital signage, story or social image, including 海報, 活動海報, 公告, 傳單, 直式看板, 限時動態 and 主視覺, even if they only describe the event and never say poster. Not for websites, app screens, slide decks, logos or multi-page print.
+description: Design finished posters as HTML rendered to exact-size PNG, built on one strong idea, one strong image and type that interacts with it, Neo-brutalist by default, with Swiss grid, Riso two-colour, quiet and night street as other styles, or the user's own TASTE.md. Use whenever someone wants a poster, event or product poster, public notice, flyer, key visual, vertical digital signage, story or social image, including 海報, 活動海報, 公告, 傳單, 直式看板, 限時動態 and 主視覺, even if they only describe the event and never say poster. Not for websites, app screens, slide decks, logos or multi-page print.
 ---
 
 # sanposter
@@ -11,7 +11,16 @@ The usual failure is a web page at poster size: flat colour blocks, a big headin
 
 ## Before starting
 
-1. **Style.** Read `TASTE.md` in the user's working folder if there is one. Otherwise read the `TASTE.md` next to this file. It decides colour, type, line and mood. The method below stays the same for any style.
+1. **Style.** Read `TASTE.md` in the user's working folder if there is one. Otherwise, if they name a style or describe one from this table, read that one file. Otherwise read the `TASTE.md` next to this file, which is Neo-brutalism. The style decides colour, type, line and mood. The method below stays the same for any style.
+
+   | Style | Also called | File |
+   |---|---|---|
+   | Swiss grid | 瑞士、國際主義、網格、極簡黑白紅 | `styles/swiss.md` |
+   | Riso two-colour print | 孔版印刷、雙色、網點、復古印刷 | `styles/riso.md` |
+   | Quiet | 留白、日系、安靜、極簡 | `styles/quiet.md` |
+   | Night street | 電影感、夜景、霓虹、滿版照片 | `styles/night.md` |
+
+   Do not mix two styles on one sheet. If the default clearly works against the occasion, for example a memorial, say so in one sentence and name the style that fits.
 2. **Brief.** Settle these from what the user already said:
    - who sees it, where, from how far, for how long
    - the one thing they should feel or do
@@ -69,7 +78,8 @@ Feedback on a poster is often short, such as "ugly" or "rough". Find which layer
 
 | File | Read it when |
 |---|---|
-| `TASTE.md` | always, unless the user has their own |
+| `TASTE.md` | always, unless the user has their own or chose a style below |
+| `styles/*.md` | the user chose that style: read only that one. Some bring extra code to put after `kit.js` |
 | `references/idea.md` | step 1 and step 3 |
 | `references/image.md` | step 2 |
 | `references/kit.md` | step 3, before writing HTML |

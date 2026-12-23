@@ -1,6 +1,6 @@
 # TASTE: Neo-brutalism
 
-The default style. To use another one, put a `TASTE.md` with the same headings in your working folder. It replaces this file completely.
+The default style. To use another one, name a style from `styles/`, or put a `TASTE.md` with the same headings in your working folder. Either replaces this file completely.
 
 ## Mood
 

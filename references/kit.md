@@ -151,6 +151,17 @@ function holes(c, isHole, { min = 4, grow = 6, rim = [30, 30, 30] } = {}) {
 // Soft or loose edges (spray, hair, smoke): keep(r, g, b) returns 0 to 1 and thins the pixel. Works when the poster behind has the photo's own background tone.
 function fade(c, keep) { const x = c.getContext('2d'), D = x.getImageData(0, 0, c.width, c.height), p = D.data; for (let i = 0; i < p.length; i += 4) if (p[i + 3]) p[i + 3] *= keep(p[i], p[i + 1], p[i + 2]); x.putImageData(D, 0, 0); return c }
 function grade(src, { sat = 1, con = 1, bri = 1, gray = 0, hue = 0 } = {}) { const c = tag(cv(src.width, src.height), src.W, src.H, src.k, src.pad), x = c.getContext('2d'); x.filter = `grayscale(${gray}) brightness(${bri}) saturate(${sat}) contrast(${con}) hue-rotate(${hue}deg)`; x.drawImage(src, 0, 0); return c }
+// Take r units off a cut-out along its path. Removes the thin rim where the old background still shows.
+function shave(c, paths, r) {
+  const x = c.getContext('2d'); x.save(); x.setTransform(c.k, 0, 0, c.k, 0, 0); x.globalCompositeOperation = 'destination-out'; x.lineJoin = 'round'; for (const w of [r * 2, r]) { x.lineWidth = w; paths.forEach(p => x.stroke(new Path2D(p))) } x.restore();   // twice: one stroke can leave a hairline in the middle
+  const D = x.getImageData(0, 0, c.width, c.height), p = D.data; for (let i = 3; i < p.length; i += 4) if (p[i] < 40) p[i] = 0; x.putImageData(D, 0, 0); return c;
+}
+// Photo in two colours: dark and light are [r, g, b]. gam under 1 opens the shadows, gain lifts everything.
+function duo(c, dark, light, { gam = 1, gain = 1 } = {}) {
+  const x = c.getContext('2d'), D = x.getImageData(0, 0, c.width, c.height), p = D.data;
+  for (let i = 0; i < p.length; i += 4) if (p[i + 3]) { const l = Math.min(1, Math.pow((p[i] * .3 + p[i + 1] * .59 + p[i + 2] * .11) / 255, gam) * gain); for (let j = 0; j < 3; j++) p[i + j] = dark[j] + (light[j] - dark[j]) * l }
+  x.putImageData(D, 0, 0); return c;
+}
 // Place a canvas. clip = [x, y, w, h] on the sheet shows only that part: put the same cut-out twice to pass behind one thing and in front of another.
 function put(c, { x = 0, y = 0, s = 1, rot = 0, flip = false, clip = [0, 0, sheet().clientWidth, sheet().clientHeight] } = {}) {
   const o = document.createElement('div'), d = document.createElement('div'), p = c.pad || 0, k = c.k || 1, n = cv(c.width, c.height); n.getContext('2d').drawImage(c, 0, 0); n.style = 'display:block;width:100%';
