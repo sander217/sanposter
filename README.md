@@ -3,9 +3,9 @@
 A skill that makes an AI agent design posters instead of web pages at poster size. One idea, one strong image, type that does something to it. The default style is Neo-brutalism, and you can replace it.
 
 <p>
-<img src="docs/pigeon.jpg" height="420" alt="Public notice: a pigeon leans over a black wall and pecks the character for feed">
-<img src="docs/repair.jpg" height="420" alt="Repair day: a cracked poster with a cracked fan, held together by yellow tape">
-<img src="docs/lemon.jpg" height="420" alt="Lemon soda: a lemon slice sinks into four rows of type">
+<img src="docs/pigeon.jpg" width="32.8%" alt="Public notice: a pigeon leans over a black wall and pecks the character for feed">
+<img src="docs/repair.jpg" width="26.1%" alt="Repair day: a cracked poster with a cracked fan, held together by yellow tape">
+<img src="docs/lemon.jpg" width="37.1%" alt="Lemon soda: a lemon slice sinks into four rows of type">
 </p>
 
 *Made with this method. The subjects, places, dates and prices are invented.*
