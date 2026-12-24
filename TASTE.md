@@ -29,11 +29,12 @@ Black type on any of these is safe. White type on orange only at headline size. 
 
 - One very heavy face for the headline, set as large as the sheet allows. One plain heavy face for facts. No third face.
 - Type is material. It can be stretched, bent, cut or covered when the idea gives a reason. Never distort it just to add energy.
-- Facts are small, heavy, in one place, and level with the sheet or stuck to an object.
+- One giant character may be drawn as blocks instead of set in a font: bars of one weight, straight cuts, running off the sheet.
+- Facts belong to the picture: inside a bar of the headline, in the gap the image leaves, along an edge, stuck to an object. Keep them together, level or exactly vertical, and either large or small, not in between.
 
 ## Image
 
-- One hero, cropped or running off the sheet. Its size is the statement.
+- One hero, cropped or running off the sheet. Its size is the statement. Or one subject repeated until it fills the sheet, with one break in the pattern.
 - A real photo with texture, cut out hard. Keep it sharp and slightly over-contrasted.
 - No stock-photo mood, no icon set, no figure built from basic shapes.
 
@@ -46,4 +47,4 @@ Black type on any of these is safe. White type on orange only at headline size. 
 
 This style has a cliche, borrowed from web components: a black outline round every box, the same offset shadow on each, a random bright colour in every one, stars and smileys in the gaps. A poster has no buttons, so none of that has a reason to be there.
 
-Also out: stickers and arrows as decoration, slogans that describe the design, fake wear and tear, a slanted text block with no object under it.
+Also out: effects on letters such as bevel, gloss, glass, drips or glow, stickers and arrows as decoration, slogans that describe the design, fake wear and tear, a slanted text block with no object under it.

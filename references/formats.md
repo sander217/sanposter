@@ -36,7 +36,7 @@ Colour and image fill the whole sheet. Only the headline, facts and logo have to
 - **Stories.** Meta asks image ads in Instagram Stories to keep about 14% at the top, 35% at the bottom and 6% at each side free of text and logos ([ads guide](https://www.facebook.com/business/ads-guide/update/image/instagram-story)). On 1080 x 1920 the free area is x 65 to 1015, y 269 to 1248. For a story that is not an ad, a secondary line may sit lower, but nothing that must be read.
 - **Reels, TikTok and others.** Their overlays change and we could not confirm numbers from an official page. Look up the platform's current template, or use the Stories numbers.
 - **Digital players.** Keep 5% on each side free of text, because frames and overscan hide edges.
-- **Feed posts.** The profile grid may crop the picture. Keep the headline in the middle 80%.
+- **Feed posts.** The profile grid may crop the picture. Keep the headline and the date at least 5% of the width away from the left and right edges.
 
 Draw the safe area as a rectangle over the final render once, look, then remove it.
 

@@ -15,7 +15,7 @@ Link to the photo's remote address in the HTML. Ask before you download files to
 
 ## Searching
 
-Use a browser for the search pages, because libraries often refuse command line requests. Search in English with the pose, not only the subject: "swimmer butterfly front", not "pool". Two or three searches are enough. Note the photo page of each candidate, then build a small HTML page with the remote images at about 400 px wide and render it.
+Use a browser for the search pages, because libraries often refuse command line requests. Search in English with the pose, not only the subject: "swimmer butterfly front", not "pool". Two or three searches per draft are enough, and drafts with different heroes need different photos. Note the photo page of each candidate, then build a small HTML page with the remote images at about 400 px wide and render it.
 
 **Read the photo page before you spend time on a photo.** The caption shows what the picture does not: a historic person, a real athlete, a child, another place. Do not use children or named people for a notice or an advertisement. If an adult can be recognised, prefer a crop or an angle that hides the face. Otherwise tell the user that the licence does not cover the person's consent.
 
@@ -27,7 +27,7 @@ Collect 8 to 20 candidates and look at them side by side in one contact sheet. J
 - **Outline.** Is the silhouette alone recognisable? Fill it with black in your head.
 - **Light.** One clear direction and real contrast. Flat light looks like a catalogue.
 - **Background.** Plain, or clearly different from the subject's edge.
-- **Pixels.** Look at the exact part you will use at 100%.
+- **Pixels.** Look at the exact part you will use at 100%. This also shows whether the photo is really a 3D render: flat facets, no dust, no scratches. Take a real one.
 
 `needed px = size of the part on the sheet x render scale`
 

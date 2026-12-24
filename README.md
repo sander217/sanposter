@@ -14,6 +14,7 @@ A skill that makes an AI agent design posters instead of web pages at poster siz
 
 - a finished poster as PNG at exact size, plus the HTML behind it
 - three compositions compared before one is finished
+- a second round with new directions when the first one does not land
 - proper Traditional Chinese display type: fonts tested character by character, line breaks, vertical setting, punctuation
 - safe areas for stories and vertical screens, type sizes worked out from reading distance
 - a list of every photo and font with its licence
@@ -42,6 +43,14 @@ Name a style in your request, for example "in the Riso style" or 「用留白風
 
 For your own style, put a `TASTE.md` in your working folder, with the same headings as [TASTE.md](TASTE.md). A style you name in the request still comes first. The method stays, the look changes.
 
+## Two rounds
+
+The first round is one finished poster in one style. If it does not land, say so: the second round starts with a brainstorm, shows you three sketches, and waits for your choice. Only then are styles crossed, with real material instead of effects. You can also ask for a cross directly, for example 「brutalism x 水墨」. How it works: [remix.md](references/remix.md).
+
+<img src="docs/rounds.jpg" width="96%" alt="Two posters for the same invented aquarium night. Round 1: a wall of staring goldfish, one is missing, and the gap says you. Round 2: a real ink painting of a carp printed over a giant red character for look, with its eye in the opening of the character">
+
+*Left: round 1, Neo-brutalism. Right: round 2, Neo-brutalism x ink wash.*
+
 ## Limits
 
 - Files are RGB. For offset printing, a printer or designer has to convert and proof them. See [formats.md](references/formats.md).
@@ -51,7 +60,7 @@ For your own style, put a `TASTE.md` in your working folder, with the same headi
 
 ## 繁體中文
 
-這個技能讓 AI agent 真的做海報，而不是把網頁放大。每張海報只講一個點子，用一張有力的圖，讓字和圖互相作用。預設風格是 Neo-brutalism，另外有 Swiss 網格、Riso 雙色、留白、夜景四種，說出名字就能換。也可以在工作資料夾放一份自己的 `TASTE.md`。
+這個技能讓 AI agent 真的做海報，而不是把網頁放大。每張海報只講一個點子，用一張有力的圖，讓字和圖互相作用。預設風格是 Neo-brutalism，另外有 Swiss 網格、Riso 雙色、留白、夜景四種，說出名字就能換。第一輪先交一張完成的海報，不滿意再進第二輪：先一起發想三個方向，你選了之後才做風格混搭，例如「brutalism x 水墨」。也可以在工作資料夾放一份自己的 `TASTE.md`。
 
 會拿到：精確尺寸的 PNG、可以再修改的 HTML、三種構圖的比較，以及照片和字型的授權清單。檔案是 RGB，要送印刷廠的話，需要由印刷廠或設計師轉檔打樣。
 
@@ -60,6 +69,8 @@ For your own style, put a `TASTE.md` in your working folder, with the same headi
 Altered photos from Unsplash, under the [Unsplash licence](https://unsplash.com/license): [pigeon](https://unsplash.com/photos/white-and-purple-bird-in-close-up-photography-axdNdE_5Ztc) by @sneha_snaps, [fan](https://unsplash.com/photos/a-round-black-object-with-a-round-top-RNQA0_f1ASI) by @arianzesan, [lemon](https://unsplash.com/photos/sliced-orange-fruit-on-white-background-G693X4i3F2I) by @mockupgraphics.
 
 Style samples: [man with umbrella](https://unsplash.com/photos/person-holding-black-umbrella-V0cxpREVeG0) by @krrishabh, [umbrella from below](https://unsplash.com/photos/yellow-umbrella-RnLqehREQr8) by @katherine1690, [white umbrella](https://unsplash.com/photos/a-lone-white-umbrella-standing-in-the-middle-of-a-field-uz3qvT9KeHo) by @freys, [night street](https://unsplash.com/photos/man-crossing-road-with-umbrella-tbS9zHMvyus) by @leronep.
+
+Two rounds: [goldfish](https://unsplash.com/photos/gold-fish-7K3VasWk47Q) by @kyawthutun, altered. Attributed to Nagasawa Rosetsu, [Carp](https://www.metmuseum.org/art/collection/search/55385), The Metropolitan Museum of Art, public domain, altered.
 
 ## Licence
 
