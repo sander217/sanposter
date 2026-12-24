@@ -40,7 +40,7 @@ Name a style in your request, for example "in the Riso style" or 「用留白風
 | [Quiet](styles/quiet.md) | exhibitions, books, theatre, calm occasions |
 | [Night street](styles/night.md) | film, concerts, bars, late events |
 
-For your own style, put a `TASTE.md` in your working folder, with the same headings as [TASTE.md](TASTE.md). The method stays, the look changes.
+For your own style, put a `TASTE.md` in your working folder, with the same headings as [TASTE.md](TASTE.md). A style you name in the request still comes first. The method stays, the look changes.
 
 ## Limits
 

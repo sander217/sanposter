@@ -11,7 +11,12 @@ The usual failure is a web page at poster size: flat colour blocks, a big headin
 
 ## Before starting
 
-1. **Style.** Read `TASTE.md` in the user's working folder if there is one. Otherwise, if they name a style or describe one from this table, read that one file. Otherwise read the `TASTE.md` next to this file, which is Neo-brutalism. The style decides colour, type, line and mood. The method below stays the same for any style.
+1. **Style.** Take the first of these that applies:
+   - The user names or describes a style from the table below: read that one file.
+   - Their working folder has a `TASTE.md` written for posters, with the headings Mood, Colour, Type, Image, Line and Leave out: read it. A `TASTE.md` with other headings, for example about layout, components or gradients, is for websites or apps. Do not use it and do not change it.
+   - Otherwise read the `TASTE.md` next to this file, which is Neo-brutalism.
+
+   The style decides colour, type, line and mood. The method below stays the same for any style.
 
    | Style | Also called | File |
    |---|---|---|
@@ -78,7 +83,7 @@ Feedback on a poster is often short, such as "ugly" or "rough". Find which layer
 
 | File | Read it when |
 |---|---|
-| `TASTE.md` | always, unless the user has their own or chose a style below |
+| `TASTE.md` | the user named no style and has no poster `TASTE.md` of their own |
 | `styles/*.md` | the user chose that style: read only that one. Some bring extra code to put after `kit.js` |
 | `references/idea.md` | step 1 and step 3 |
 | `references/image.md` | step 2 |
